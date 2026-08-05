@@ -28,6 +28,19 @@ The system is built using Python and Streamlit for the user interface, Qdrant as
 - Docker
 - PyPDF2
 - Requests
+ ## Technologies and Libraries
+
+- Python 3.11+
+- Streamlit
+- PyMuPDF
+- Sentence Transformers
+- Transformers
+- PyTorch
+- Qdrant Client
+- Qdrant Docker
+- Requests
+- Python Dotenv
+- OpenRouter API
 
 ## Project Workflow
 
