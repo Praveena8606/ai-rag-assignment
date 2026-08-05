@@ -102,7 +102,7 @@ streamlit run app.py
 ## Demo Video
 
 Google Drive Link:
-https://drive.google.com/drive/folders/1KhgKb8_UC6o4NMHySe3M9keS2nn0HG5L
+https://drive.google.com/file/d/1KvxZSaqvNSWju3YdZANXpE2UsQ_ulW1w/view?usp=sharing
 
 ## Outcome
 
