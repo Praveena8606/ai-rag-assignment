@@ -99,6 +99,10 @@ streamlit run app.py
 - What did the Supreme Court state in the Lalita Kumari case regarding FIR registration?
 - What is an Information Memorandum under the Insolvency Resolution Process?
 - Summarize the main findings of the selected document.
+## Demo Video
+
+Google Drive Link:
+https://drive.google.com/drive/folders/1KhgKb8_UC6o4NMHySe3M9keS2nn0HG5L
 
 ## Outcome
 
